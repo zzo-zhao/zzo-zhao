@@ -4,9 +4,9 @@ I work with radar signals and 3D point clouds. I’m also exploring how AI codin
 
 ## Point-HRRP-Net
 
-What can a point cloud tell us when two radar profiles look almost identical? In the example below, the cylinder and the composite target have nearly matching radar peaks. Their silhouettes give another clue.
+At 90°, these three simulated targets produce a radar peak at the same range bin. The point clouds reveal what the peak location alone misses.
 
-[![Three paired radar profiles and point clouds from the dataset](https://raw.githubusercontent.com/zzo-zhao/HRRP-PC-Paired-Dataset/main/assets/paired-samples.png)](https://github.com/zzo-zhao/HRRP-PC-Paired-Dataset)
+[![Three paired radar profiles and point clouds from the dataset](https://raw.githubusercontent.com/zzo-zhao/HRRP-PC-Paired-Dataset/main/assets/paired-samples.png?v=90)](https://github.com/zzo-zhao/HRRP-PC-Paired-Dataset)
 
 **[Explore 8,688 simulated pairs](https://github.com/zzo-zhao/HRRP-PC-Paired-Dataset)** · [Read the paper in Remote Sensing](https://doi.org/10.3390/rs18060868) · [Load a sample](https://github.com/zzo-zhao/HRRP-PC-Paired-Dataset#load-one-pair)
 
